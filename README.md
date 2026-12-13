@@ -1,4 +1,7 @@
-achievement earned:
+![Achievement](https://img.shields.io/badge/HACKVERSE_2026-3rd_Runner--Up-blue?style=for-the-badge)
+![Prize](https://img.shields.io/badge/Prize-₹10,000-success?style=for-the-badge)
+
+
 <table>
   <tr>
     <td>
@@ -12,6 +15,8 @@ achievement earned:
     </td>
   </tr>
 </table>
+
+
 #The BlindVision ecosystem:
 
 1)physical skin sensation embedded haptic display based on the principle of micropneumatic technology.
