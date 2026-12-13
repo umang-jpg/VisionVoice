@@ -1,3 +1,7 @@
+achievement earned:
+secured 3rd runner-up position with a prize of 10000/- at HACKVERSE 2026 under the team name "AIRNOMADS"
+with applauds for emphasis on orchestration and ux design.
+
 #The BlindVision ecosystem:
 
 1)physical skin sensation embedded haptic display based on the principle of micropneumatic technology.
